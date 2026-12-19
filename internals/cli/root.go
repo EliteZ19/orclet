@@ -29,4 +29,5 @@ func Execute() {
 
 func init() {
 	rootCmd.AddCommand(workerCmd)
+	//TODO: add command to automacically install the binary as a windows service, uninstall it, start the service and stop the service
 }
